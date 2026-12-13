@@ -203,6 +203,7 @@
 - [NVlabs/Fast-dLLM](https://github.com/NVlabs/Fast-dLLM) — NVIDIA's acceleration suite for diffusion LLMs/VLMs: v1 is training-free (KV cache + parallel decoding), v2 adds block-diffusion fine-tuning; large practical speedups (2025–2026).
 - [ZHZisZZ/dllm](https://github.com/ZHZisZZ/dllm) — A unified training / inference / evaluation toolkit reproducing LLaDA/Dream plus diffu-GRPO; the closest thing to a standard dLLM harness for practitioners (2026).
 - [Open-dLLM / Open-dCoder](https://github.com/pengzhangzhi/Open-dLLM) — The most open dLLM release to date: the full pipeline from raw data (FineCode) through masked-diffusion pretraining (Qwen2.5-Coder-initialized, MDM objective) to checkpoints, eval, and inference — where LLaDA/Dream release only weights; Apache-2.0, and the 0.5B Open-dCoder is competitive with much larger dLLMs on code completion ([weights](https://huggingface.co/fredzzp/open-dcoder-0.5B)) (2026).
+- [dllm-labs/mojo-dllm](https://github.com/dllm-labs/mojo-dllm) — Brings local, consumer-hardware dLLM inference to Mojo: the GGUF reader, tokenizer, quantized kernels, and denoising loop are pure Mojo with no Python at runtime (Apache-2.0), running LLaDA-8B/1.5, Dream-7B, Dream-Coder, and DiffuCoder on CPU and NVIDIA GPUs with verified llama.cpp logit/tokenizer parity — ~2x faster per step than llama.cpp's diffusion CLI on a 12-thread laptop CPU while fitting LLaDA-8B in 1.1 GB VRAM (~18 tok/s on a 6 GB RTX 3050 Laptop GPU) (2026).
 
 ## 📚 Related Awesome Lists
 
